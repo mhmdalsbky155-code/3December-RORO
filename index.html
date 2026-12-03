@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="theme-color" content="#14040c">
-<title>لرورتي</title>
+<title>For Rorty</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Cinzel:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -22,8 +22,8 @@ canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index
 #front{z-index:6}
 #stars{z-index:1}
 .stage{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:3;padding:16px}
-.to{font-family:'Aref Ruqaa','Great Vibes',cursive;font-weight:700;font-size:clamp(34px,10vw,52px);line-height:1.5;color:var(--gold);text-shadow:0 0 24px rgba(233,199,143,.35);margin:0 0 6px;text-align:center;transition:opacity .8s,transform .8s}
-.sub{font-family:'Cairo','Cinzel',sans-serif;letter-spacing:0;font-size:15px;color:#e8b9c6;opacity:.8;margin:0 0 30px;text-transform:uppercase;transition:opacity .8s}
+.to{font-family:'Great Vibes',cursive;font-size:clamp(34px,10vw,56px);color:var(--gold);text-shadow:0 0 24px rgba(233,199,143,.35);margin:0 0 6px;text-align:center;transition:opacity .8s,transform .8s}
+.sub{font-family:'Cinzel',serif;letter-spacing:.35em;font-size:11px;color:#e8b9c6;opacity:.8;margin:0 0 30px;text-transform:uppercase;transition:opacity .8s}
 .env-wrap{position:relative;width:min(86vw,360px);aspect-ratio:1.5;perspective:1100px;transition:transform 1.1s cubic-bezier(.6,.05,.2,1),opacity .9s;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55)) drop-shadow(0 0 40px rgba(255,77,121,.25));touch-action:none;cursor:grab;animation:float 4s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-8px)}}
 .env{position:absolute;inset:0}
@@ -50,7 +50,7 @@ canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index
 .hint{position:absolute;left:50%;bottom:-86px;transform:translateX(-50%);text-align:center;width:100%;transition:opacity .5s;pointer-events:none}
 .hint .arrow{display:block;width:26px;height:26px;margin:0 auto 8px;border-left:2px solid var(--gold);border-top:2px solid var(--gold);transform:rotate(45deg);animation:up 1.6s ease-in-out infinite;opacity:.9}
 @keyframes up{0%{transform:translateY(10px) rotate(45deg);opacity:0}50%{opacity:1}100%{transform:translateY(-8px) rotate(45deg);opacity:0}}
-.hint span{font-family:'Cairo','Cinzel',sans-serif;letter-spacing:0;font-size:16px;text-transform:uppercase;color:var(--gold)}
+.hint span{font-family:'Cinzel',serif;letter-spacing:.3em;font-size:12px;text-transform:uppercase;color:var(--gold)}
 /* opened state */
 .opening .flap{transform:perspective(700px) rotateX(180deg)}
 .opening.flapback .flap{z-index:1}
@@ -99,8 +99,8 @@ canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index
 
 <canvas id="front"></canvas>
 <div class="stage" id="stage">
-  <h2 class="to">لرورتي حبيبتي</h2>
-  <p class="sub">رسالة، ليكِ إنتِ بس</p>
+  <h2 class="to">For my Rorty</h2>
+  <p class="sub">A letter, just for you</p>
   <div class="env-wrap" id="env">
     <div class="env">
       <div class="back"></div>
@@ -109,15 +109,15 @@ canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index
       <div class="flap" id="flap"><i></i><b></b></div>
       <div class="seal"><div class="wax"><span class="emb"><svg viewBox="0 0 24 24"><path d="M12 19s-6.500-4-6.500-8.500A3.600 3.600 0 0 1 12 8.300a3.600 3.600 0 0 1 6.500 2.200C18.500 15 12 19 12 19z" fill="#8e0f27"/></svg></span></div></div>
     </div>
-    <div class="hint"><i class="arrow"></i><span>اسحبي لفوق</span></div>
+    <div class="hint"><i class="arrow"></i><span>Swipe up</span></div>
   </div>
 </div>
 
 <div class="letter" id="letter">
   <div class="card" id="card" dir="rtl" lang="ar">
-    <h1>رورتي حبيبتي</h1>
+    <h1>لرورتي حبيبتي</h1>
     <svg class="orn" viewBox="0 0 120 14" fill="none" stroke="#b07e54" stroke-width="1"><path d="M2 7h44M74 7h44"/><path d="M60 11.500s-5-3.100-5-6.500a2.700 2.700 0 0 1 5-1.500 2.700 2.700 0 0 1 5 1.500c0 3.400-5 6.500-5 6.500z" fill="#b3173f" stroke="none"/></svg>
-    <p>في ناس بتعيش بتدور طول عمرها على مكان يحسسها إنها بانها فبيتها وأنا لقيت بيتي فيكي</p>
+    <p>في ناس بتعيش طول عمرها تدور على مكان يحسسها كانها فبيتها وانا لقيت بيتي فيكي وفوجودك جنبي</p>
     <p>وجودك بيخلي الايام العاديه حاجه عايز احتفظ بيها فقلبي وضحكتك أحلى صوت ممكن اكون سمعتو فحياتي ابتسامتك دي اول حاجه بفتكرها لما الدنيا تبقي قاسيه عليا عشان تفكرني قد ايه ممكن يبقي لسا فالدنيا حاجات جميله تستحق احارب عشانها</p>
     <p>شكرا على وجودك جنبي واحساس الدفا والامان وعلى كل لحظه حلوه واحساس عيشتيهولي من غير متقصدي او تعرفي انك بتعمليلي حاجه عمر محد قبلك عملها عشاني بتخلي الطفل الداخلي ليا يحس بالامان والحب لاول مره</p>
     <p>مش هقدر اوعدك بحياه مثاليه بس اوعدك إني هختارك النهارده وبكرا وبعدو وكل يوم في فاي شكل من اشكال المستقبل وتحت اي ظروف هنعيشها سوا دايما هتلاقيني سندك وضهرك وامانك وراحتك دايما هتلاقيني الاب والحبيبي والصاحب دايما هتلاقيني هنا جنبك يرورو يحبيبتي</p>
@@ -191,12 +191,12 @@ let opened=false,dragging=false,startY=0,startX=0,prog=0;
 const paper=$('paper'),flap=$('flap');
 function setProg(p){prog=Math.max(0,Math.min(1,p));
   flap.style.transition='none';flap.style.transform=`perspective(700px) rotateX(${prog*38}deg)`;
-  env.style.transform=`translateY(${-prog*26}px) scale(${1+prog*.03})`;env.style.animation='none';}
+  }
 function down(e){if(opened)return;dragging=true;startY=e.clientY;startX=e.clientX;try{env.setPointerCapture(e.pointerId)}catch(_){}}
 function move(e){if(!dragging||opened)return;const dy=startY-e.clientY;setProg(dy/140);
   if(dy>6&&Math.random()<.4){const r=env.getBoundingClientRect();spawn(r.left+Math.random()*r.width,r.top+8,{front:true,vy:-1-Math.random()*1.5,s:5+Math.random()*7,max:60})}}
 function up(e){if(!dragging||opened)return;dragging=false;const moved=Math.abs(startY-e.clientY)+Math.abs(startX-e.clientX);
-  if(prog>.45||moved<8)openIt();else{flap.style.transition='transform .5s';flap.style.transform='perspective(700px) rotateX(0deg)';env.style.transition='transform .5s';env.style.transform='';setTimeout(()=>{env.style.transition='';env.style.animation=''},520);prog=0}}
+  if(prog>.45||moved<8)openIt();else{flap.style.transition='transform .5s';flap.style.transform='perspective(700px) rotateX(0deg)';prog=0}}
 env.addEventListener('pointerdown',down);env.addEventListener('pointermove',move);env.addEventListener('pointerup',up);env.addEventListener('pointercancel',up);
 addEventListener('keydown',e=>{if(!opened&&(e.key==='ArrowUp'||e.key==='Enter'||e.key===' '))openIt()});
 // swipe anywhere on stage too
